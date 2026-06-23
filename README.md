@@ -42,13 +42,13 @@ Investissement : une soudeuse à point pour assembler les cellules au bon format
 
 || Avant | Après |
 |---|---|---|
-| **Vitesse max** | 53 km/h | 53 km/h |
+| **Vitesse max** | 58 km/h | 58 km/h |
 | **Autonomie** | ~30 km | **~60 km** ✅ |
 | **BMS** | Origine | Origine (inchangé) |
 | **Monitoring** | DMS + sonde origine | DMS + sonde origine |
 | **Poids** | Standard | Un peu plus (plus de cellules) |
 
-**53 km/h de pointe** — ça suffit très largement en ville/périurbain. Plus tu tires de courant, plus tu vides la batterie vite. Autant garder une conso raisonnable et profiter des bornes.
+**58 km/h de pointe** — ça suffit très largement en ville/périurbain. Plus tu tires de courant, plus tu vides la batterie vite. Autant garder une conso raisonnable et profiter des bornes.
 
 ## Photos
 
